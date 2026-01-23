@@ -97,3 +97,10 @@ Based on the data and behavioral analysis, I propose the following:
 2. **Standardize Regional Success:** The West Region outperforms the East by 15%. I recommend conducting a "Sales Script Audit" to identify the West's closing techniques and train the East team on these best practices.
 3. **Automate Low-Value Opportunities:** The data shows small deals (<$5k) take as long to close as large deals (51 days). A potential reason is that sales reps deprioritize them to focus on quota-impacting accounts. Implementing automated email nurture campaigns for small leads could reduce manual workload and accelerate their cycle time.
 
+---
+
+## 📂 Data Source
+* **Dataset:** Sales Pipeline Data
+* **Source:** [Maven Analytics Data Playground](https://mavenanalytics.io/data-playground/crm-sales-opportunities)
+* **Note:** This is a synthetic dataset provided by Maven Analytics for educational and portfolio building purposes.
+
